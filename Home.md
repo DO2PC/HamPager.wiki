@@ -1,6 +1,6 @@
 Welcome to the HamPager wiki!
 
-A pager for Dapnet is to be created here, which:
+A Pocsag pager for Dapnet is to be created here, which:
 
 - can receive the old Skyper rubrics
 - 64 own RICs can receive
