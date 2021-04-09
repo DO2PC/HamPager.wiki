@@ -6,6 +6,8 @@ graphic Display 2-2,7" (LCD, OLED?)
 
 RX Freq. 439.9875MHz (changeable?)
 
+Pocsag Decoder
+
 Skyper-Rubrics
 
 Subrics
