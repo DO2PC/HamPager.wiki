@@ -1,0 +1,11 @@
+3V Power Supply via LiIon Accu
+
+graphic Display 2-2,7" (LCD, OLED?)
+
+RX Freq. 439.9875MHz (changeable?)
+
+Skyper-Rubrics
+
+Subrics
+
+Each Rubrics with individual Setting for Signalling
